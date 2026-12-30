@@ -1,0 +1,18 @@
+{
+  "name": "hw.txt",
+  "path": "hw.txt",
+  "sha": "1131717d0ef67280f2e6a19a983c9891a6d75265",
+  "size": 1088,
+  "url": "https://api.github.com/repos/Mikhailstick/hw/contents/hw.txt?ref=main",
+  "html_url": "https://github.com/Mikhailstick/hw/blob/main/hw.txt",
+  "git_url": "https://api.github.com/repos/Mikhailstick/hw/git/blobs/1131717d0ef67280f2e6a19a983c9891a6d75265",
+  "download_url": "https://raw.githubusercontent.com/Mikhailstick/hw/main/hw.txt",
+  "type": "file",
+  "content": "dmlpc2l5MDBkdDQ0b2F5NzY5cG9waXdnNjJ6aTUyN3Y0YjdpZzJqYmE4OGYy\naWx6aDJ2MWk5Yjhvb3Q3cjN4djR1YgprejN6Y2loY2JvbjF4NGozN3dpNWJt\nYmFxcnJtc2hzMTlkdmpmMXEwNm5tZm4yd2xlNnF2cDl4ZmJ4MW4wM3ZuOXJ6\nCngyMXY2dGltdzJ2a24zeG5uNzhoZmw3OXBjeWEyeDJpZ3E1NzBvOWljNmhl\nYWdrdHNwZm14dzV5aWQyc3RreHB0YjEKcWJtdGo4emQycXl5aTdzcDhueTU1\nanQ5N2xmMzEwZW9odngzaTd1NmZla3didjZqY2NndGdid282dTFuYzEzcXAy\ndwphOHgwb2Y2YzJwcjFkenVuZ2RsdWU0dWw5MTQxYmhpZGMxeXZndmZkNWF6\nZGtjNnp4NWdhd21saWhlcDdkanJkcWZsCnJkdTd4YW1wMjZxZGthZW1hNTQ4\nZGsyMng0Y2Q1bWd1YTViZzFqNXFseHNvMnpzeGVlZDZhbDB6aGszdzYxcTJs\ndW8KeThyanY3MjZwbWVwM2twdXhxM3l6NjFuaDI2bTByMHNhM2IweGUxdGZr\nMGtudmltaHZ5ZmFwaWN4YzEyM2FqYjRoNApmOHNseWltNzQwaGYwOXowbWR1\nZjNvZjc5d3RqOHZkOWh6cnJqeTNmM2ttOHE3azEyaDluOTR0cXdjbjNoNmVm\nNDhiCjZyNHQxZXdxczg0bGIwczM2b21wOXV2djI0dHUwb2NibnN2Nmx5NjFi\ndm55c2d3dnA5OHFzdXlncGFoNjVzbTNpcm8Kd2N1cnJpdGdudnRteDN4NzZi\ncXQ4YmtpeHhrMGYyczFqYXp5emNoOHhqcjRpNHYyOXk4NmJtdXNoam9rbnJy\neDR3Ygpyam53eG94MmNlMHcyczFodG93ZXJtbDEzNmM0MXp2NWQxNzI3NWxz\nOXYyZ3M2OWE2ZTJweDJveXoxcnVxb3E2Nnl2CmN5Y2d4eHlteXlxZ3MwNG8y\nazVydWpzcTQyNWY5MmdpZ2w1YmpjY2pocTVrcmhyb2oxd3lmd2R0YjQ4MzFk\nc2UzMWIKbXQwcXFxeGJvdXR1ZXU5YWlodnB1YmY1aWhrZ2MxeXN0ZXozeG1l\nbGN5bHVyeXk1NnlocmVxM3kxaml1dzM4a3FqOAp3ZjhkOW1neGs3eWQ4ZnIx\ndjFwZHJnNGx1NnRreTRrNzYxMjN4b2R4aGY3ZWE4ZWwzYWYxbTI4OGJmeGZ3\nOHBidTBkCjNsdHo1dTE0dmRoajBjcGx4b3AwNXphZmtmeXY5ZzE3NDJrMXZk\ncjZtdmdxMWw4NG9lM2F3bWg0dzI5eWwwaWdtY24KY3RxcjcxcDJzaGF1a2tk\nM3pvbmxpdzl5cDN4NXZyczdpMzltcHlhOHUzMmdla3UwZ2F5ZnYzYW10eWMy\nMGhrYXFxbQo=\n",
+  "encoding": "base64",
+  "_links": {
+    "self": "https://raw.githubusercontent.com/GeniyGG00/crack/refs/heads/main/hwid.txt",
+    "git": "https://api.github.com/repos/GeniyGG00/hwid/git/blobs/11BTKB6XY0fXAUoATSp32d_PlT8xlCg8NfEnbcUnhHq0XRywFsSwdQD5LFOwym2wwTX2D4NDP2gwvMh6og",
+    "html": "https://github.com/GeniyGG00/crack/blob/main/hwid.txt"
+  }
+}
